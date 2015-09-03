@@ -2,6 +2,7 @@ Welcome to the black-widow wiki!
 
 <h2>Configuration File</h2>
 - [ ] Write parser that configures host, link, and router objects.
+- [ ] Configure all-pairs shortest-paths array / map.
 ```
    # Example config file
    NUM_HOSTS N1;
