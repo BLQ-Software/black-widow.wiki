@@ -27,7 +27,7 @@ class host {
     private:
         int host_id;
     public:
-        int 
+        void connect(); 
 }
 ```
 
