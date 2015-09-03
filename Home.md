@@ -3,6 +3,7 @@ Welcome to the black-widow wiki!
 <h1>Overview</h1>
 - Parse config file and initialize
 - Simulate network and record data
+- Graph data
 
 <h2>Configuration File</h2>
 - [ ] Write parser that configures host, link, and router objects.
