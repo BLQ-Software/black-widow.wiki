@@ -1,5 +1,9 @@
 Welcome to the black-widow wiki!
 
+<h1>Overview</h1>
+- Parse config file and initialize
+- Simulate network and record data
+
 <h2>Configuration File</h2>
 - [ ] Write parser that configures host, link, and router objects.
 - [ ] Configure all-pairs shortest-paths array / map.
