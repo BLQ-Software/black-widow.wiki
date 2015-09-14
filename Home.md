@@ -29,30 +29,51 @@ Welcome to the black-widow wiki!
 
 <h2>Host</h2>
 ```C++
-class host {
+class Host {
     private:
-        int host_id;
+        int host_id; // Is this the network address?
+        int address;
+        Link connection;
     public:
-        void connect(); 
+        void connect(Link new_link);
+        int get_address();
 }
 ```
 
 <h2>Link</h2>
 ```C++
-class link {
+class Link {
     private:
+        queue<Packet> buffer;
+        int buffer_size;
     public:
+        void send_packet(Packet pack);
+        void add_packet_to_buff(Packet pack);
+        double get_cost(); // Returns link cost.
 }
 ```
 
 <h2>Router</h2>
 ```C++
-class router {
+class Router {
     private:
+        int address;
+        vector<Link> links;
     public:
+        void connect();
+        int get_address();
 }
 ```
 
+<h2>Packet</h2>
+```C++
+class Packet {
+    private:
+        int dest_address;
+    public:
+        int get_dest_address();
+}
+```
 
 
 
