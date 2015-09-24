@@ -1,5 +1,8 @@
 Welcome to the black-widow wiki!
 
+<h1>Project Setup</h1> 
+- Documentation: https://read-the-docs.readthedocs.org/en/latest/getting_started.html
+
 <h1>Overview</h1>
 - Parse config file and initialize
 - Simulate network and record data
