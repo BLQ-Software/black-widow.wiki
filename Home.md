@@ -13,21 +13,21 @@ Welcome to the black-widow wiki!
 - [ ] Configure all-pairs shortest-paths array / map.
 ```
    # Example config file
-   NUM_HOSTS N1;
-   NUM_LINKS N2;
-   NUM_ROUTERS N3;
-   host 1 {
-       link 1 to router 1;
-       behavior {
-           poll host 2 every 50 sec;
-       }
-   };
-   host 2 {
-   }
-   router 1 {
-      link
-      link 2;
-   };
+   # Config file notes:
+   # Keywords -- Hosts: Routers: Links: :Links Flows: :Flows
+
+   Hosts: H1 H2
+ 
+   # No routers for this test case.
+   Routers:
+
+   Links:
+   L1: H1_H2 LR=10 LD=10 LB=64   
+   :Links
+
+   Flows:
+   F1: H1_H2 DA=20 FS=1.0
+   :Flows
 ```
 
 <h2>Host</h2>
