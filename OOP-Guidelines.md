@@ -16,7 +16,7 @@ __init__(self, **kwargs):
 
 To use private attributes within A, read and write them as A._attribute instead of using the property. Note: only do this internally.
 
-To access a read only variable "_attribute" in an instance a of A, do:
+To access a read only variable _attribute in an instance a of A, do:
 ```python
 a.attribute
 ```
